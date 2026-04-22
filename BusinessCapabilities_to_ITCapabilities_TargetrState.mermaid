@@ -1,0 +1,135 @@
+graph TB
+
+    subgraph Marketing["Marketing"]
+        MK1["Brand Management"]
+        MK2["Leads Management"]
+        MK3["Campaign Management"]
+        MK4["Social Media Management"]
+    end
+
+    subgraph Membership["Membership"]
+        MB1["Member Onboarding"]
+        MB2["Leads/Referal Management"]
+        MB3["Membership Renewal"]
+        MB4["Member Communication"]
+    end
+    
+    subgraph SpaceManagement["Space Management"]
+        S1["Facility Booking"]
+        S2["Maintenance & Upkeep"]
+        S3["Access Control"]
+        S4["Resource Allocation"]
+    end
+    
+    subgraph Finance["Finance"]
+        F1["Billing & Invoicing"]
+        F2["Payment Processing"]
+        F3["Financial Reporting"]
+        F4["Budget Management"]
+    end
+
+
+    style Marketing fill:#4b42f5,stroke:#2E5C8A,stroke-width:2px,color:#fff
+    style Membership fill:#4A90E2,stroke:#2E5C8A,stroke-width:2px,color:#fff
+    style SpaceManagement fill:#50C878,stroke:#2D7A4A,stroke-width:2px,color:#fff
+    style Finance fill:#F5A623,stroke:#B87A1A,stroke-width:2px,color:#fff
+
+    style MK1 fill:#4844c2,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MK2 fill:#4844c2,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MK3 fill:#4844c2,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MK4 fill:#4844c2,stroke:#2E5C8A,stroke-width:1px,color:#fff
+
+    style MB1 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB2 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB3 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB4 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    
+    style S1 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    style S2 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    style S3 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    style S4 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    
+    style F1 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+    style F2 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+    style F3 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+    style F4 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+
+    %% IT capability subgraphs (placed below business capabilities)
+    subgraph ITMarketing["IT — Marketing"]
+        ITMK1["CMS & Content Delivery"]
+        ITMK2["CRM & Lead Management"]
+        ITMK3["Campaign Automation"]
+        ITMK4["Social Media Integrations"]
+    end
+    style ITMK1 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+    style ITMK2 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+    style ITMK3 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+    style ITMK4 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+
+    subgraph ITMembership["IT — Membership"]
+        ITMB1["Identity & Onboarding System"]
+        ITMB2["Referral/CRM Integration"]
+        ITMB3["Billing & Renewal Engine"]
+        ITMB4["Notifications & Communications"]
+    end
+
+    subgraph ITSpaceManagement["IT — Space Management"]
+        ITS1["Booking Platform"]
+        ITS2["Maintenance Management System"]
+        ITS3["Access Control / IoT"]
+        ITS4["Resource Scheduler"]
+    end
+
+    subgraph ITFinance["IT — Finance"]
+        ITF1["Billing Engine"]
+        ITF2["Payment Gateway Integration"]
+        ITF3["Reporting & BI"]
+        ITF4["ERP / Budgeting System"]
+    end
+
+    %% Links from business capabilities down to IT capabilities
+    MK1 --> ITMK1
+    MK2 --> ITMK2
+    MK3 --> ITMK3
+    MK4 --> ITMK4
+
+    MB1 --> ITMB1
+    MB2 --> ITMB2
+    MB3 --> ITMB3
+    MB4 --> ITMB4
+
+    S1 --> ITS1
+    S2 --> ITS2
+    S3 --> ITS3
+    S4 --> ITS4
+
+    F1 --> ITF1
+    F2 --> ITF2
+    F3 --> ITF3
+    F4 --> ITF4
+
+    %% Optional styling for IT groups and nodes
+    style ITMarketing fill:#2E86AB,stroke:#1B4F72,stroke-width:2px,color:#fff
+    style ITMembership fill:#1976D2,stroke:#0D47A1,stroke-width:2px,color:#fff
+    style ITSpaceManagement fill:#2E7D32,stroke:#1B5E20,stroke-width:2px,color:#fff
+    style ITFinance fill:#FF8F00,stroke:#EF6C00,stroke-width:2px,color:#fff
+
+    style ITMK1 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+    style ITMK2 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+    style ITMK3 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+    style ITMK4 fill:#225E8F,stroke:#1B4F72,stroke-width:1px,color:#fff
+
+    style ITMB1 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+    style ITMB2 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+    style ITMB3 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+    style ITMB4 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+
+    style ITS1 fill:#3FA76D,stroke:#1B5E20,stroke-width:1px,color:#fff
+    style ITS2 fill:#3FA76D,stroke:#1B5E20,stroke-width:1px,color:#fff
+    style ITS3 fill:#3FA76D,stroke:#1B5E20,stroke-width:1px,color:#fff
+    style ITS4 fill:#3FA76D,stroke:#1B5E20,stroke-width:1px,color:#fff
+
+    style ITF1 fill:#FFB84D,stroke:#C96A00,stroke-width:1px,color:#fff
+    style ITF2 fill:#FFB84D,stroke:#C96A00,stroke-width:1px,color:#fff
+    style ITF3 fill:#FFB84D,stroke:#C96A00,stroke-width:1px,color:#fff
+    style ITF4 fill:#FFB84D,stroke:#C96A00,stroke-width:1px,color:#fff

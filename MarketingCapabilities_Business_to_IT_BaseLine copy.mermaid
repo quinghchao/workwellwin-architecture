@@ -1,0 +1,37 @@
+graph LR
+
+    subgraph Marketing["Marketing"]
+        MK1["Brand Management"]
+        MK2["Leads Management"]
+        MK3["Campaign Management"]
+        MK4["Social Media Management"]
+    end
+
+    style Marketing fill:#4b42f5,stroke:#363391,stroke-width:2px,color:#fff
+    style MK1 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+    style MK2 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+    style MK3 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+    style MK4 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+
+
+
+    %% IT capability subgraphs (placed below business capabilities)
+    subgraph ITMarketing["IT — Marketing"]
+        ITMK1["Outdated Website & CMS"]
+        ITMK2["Manual Leads Management"]
+        ITMK3["Manual Mail Merges"]
+        ITMK4["Manual Posting and Monitoring"]
+    end
+
+    style ITMarketing fill:#4844c2,stroke:#363391,stroke-width:2px,color:#fff
+    style ITMK1 fill:#4b42f5,stroke:#363391,stroke-width:1px,color:#fff 
+    style ITMK2 fill:#4b42f5,stroke:#363391,stroke-width:1px,color:#fff
+    style ITMK3 fill:#4b42f5,stroke:#363391,stroke-width:1px,color:#fff
+    style ITMK4 fill:#4b42f5,stroke:#363391,stroke-width:1px,color:#fff
+
+    %% Link each business capability to the corresponding IT capability (inner boxes linked)
+    MK1 --> ITMK1
+    MK2 --> ITMK2
+    MK3 --> ITMK3
+    MK4 --> ITMK4
+

@@ -1,0 +1,37 @@
+graph LR
+
+    subgraph Membership["Membership"]
+        MB1["Member Onboarding"]
+        MB2["Leads/Referal Management"]
+        MB3["Membership Renewal"]
+        MB4["Member Communication"]
+    end
+
+    style Membership fill:#4A90E2,stroke:#2E5C8A,stroke-width:2px,color:#fff
+    style MB1 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB2 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB3 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB4 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+
+
+    subgraph ITMembership["IT — Membership"]
+        ITMB1["Identity & Onboarding System"]
+        ITMB2["Referral/CRM Integration"]
+        ITMB3["Billing & Renewal Engine"]
+        ITMB4["Notifications & Communications"]
+    end
+
+    style ITMembership fill:#1976D2,stroke:#0D47A1,stroke-width:2px,color:#fff
+    style ITMB1 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+    style ITMB2 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+    style ITMB3 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+    style ITMB4 fill:#1E6FD8,stroke:#0D47A1,stroke-width:1px,color:#fff
+
+
+
+    MB1 --> ITMB1
+    MB2 --> ITMB2
+    MB3 --> ITMB3
+    MB4 --> ITMB4
+
+

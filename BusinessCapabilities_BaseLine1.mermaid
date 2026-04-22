@@ -1,0 +1,74 @@
+graph TD
+
+    BC["Business Capabilities"]
+
+    subgraph Marketing["Marketing"]
+        MK1["Brand Management"]
+        MK2["Leads Management"]
+        MK3["Campaign Management"]
+        MK4["Social Media Management"]
+    end
+
+    subgraph Membership["Membership"]
+        MB1["Member Onboarding"]
+        MB2["Leads/Referal Management"]
+        MB3["Membership Renewal"]
+        MB4["Member Communication"]
+    end
+    
+    subgraph SpaceManagement["Space Management"]
+        S1["Facility Booking"]
+        S2["Maintenance & Upkeep"]
+        S3["Access Control"]
+        S4["Resource Allocation"]
+    end
+    
+    subgraph Finance["Finance"]
+        F1["Billing & Invoicing"]
+        F2["Payment Processing"]
+        F3["Financial Reporting"]
+        F4["Budget Management"]
+    end
+
+    style Marketing fill:#4b42f5,stroke:#363391,stroke-width:2px,color:#fff
+    style Membership fill:#4A90E2,stroke:#2E5C8A,stroke-width:2px,color:#fff
+    style SpaceManagement fill:#50C878,stroke:#2D7A4A,stroke-width:2px,color:#fff
+    style Finance fill:#F5A623,stroke:#B87A1A,stroke-width:2px,color:#fff
+
+    style MK1 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+    style MK2 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+    style MK3 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+    style MK4 fill:#4844c2,stroke:#363391,stroke-width:1px,color:#fff
+
+    style MB1 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB2 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB3 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    style MB4 fill:#6BA3E5,stroke:#2E5C8A,stroke-width:1px,color:#fff
+    
+    style S1 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    style S2 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    style S3 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    style S4 fill:#6DD995,stroke:#2D7A4A,stroke-width:1px,color:#fff
+    
+    style F1 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+    style F2 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+    style F3 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+    style F4 fill:#F7B844,stroke:#B87A1A,stroke-width:1px,color:#fff
+
+    %% place the boxed label above the groups
+    BC --> Marketing
+    BC --> Membership
+    BC --> SpaceManagement
+    BC --> Finance
+
+    %% Style for the top boxed label (larger font)
+    style BC fill:#2B2DFF,stroke:#363391,stroke-width:3px,color:#ffffff,font-size:24px,font-weight:bold
+
+    %% Color the connector lines from the Business Capabilities box to each group
+    %% link order: 0=BC->Marketing, 1=BC->Membership, 2=BC->SpaceManagement, 3=BC->Finance
+    linkStyle 0 stroke:#363391,stroke-width:3px
+    linkStyle 1 stroke:#2E5C8A,stroke-width:3px
+    linkStyle 2 stroke:#2D7A4A,stroke-width:3px
+    linkStyle 3 stroke:#B87A1A,stroke-width:3px
+
+
